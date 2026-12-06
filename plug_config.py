@@ -3,12 +3,38 @@ from plugs.manager import PlugManager
 from plugs.plug import Plug
 
 plugs = [
-    # Plug(
-    #     name="abdm",
-    #     package_name="git+https://github.com/care-ecosystem/care_abdm.git",
-    #     version="@develop",
-    #     configs={},
-    # ),
+    Plug(
+        name="abdm",
+        package_name="git+https://github.com/care-ecosystem/care_abdm.git",
+        version="@develop",
+        configs={
+              "ABDM_GATEWAY_URL": os.getenv(
+                "ABDM_GATEWAY_URL"
+            ),      "ABDM_GATEWAY_URL": os.getenv(
+                "ABDM_GATEWAY_URL"
+            ),
+                  "ABDM_ABHA_URL": os.getenv(
+                "ABDM_ABHA_URL"
+            ),
+                  "ABDM_FACILITY_URL": os.getenv(
+                "ABDM_FACILITY_URL"
+            ),    
+            "ABDM_CM_ID": os.getenv(
+                "ABDM_CM_ID"
+            ),
+                  "ABDM_BENEFIT_NAME": os.getenv(
+                "ABDM_BENEFIT_NAME"
+            ),
+                  "ABDM_CLIENT_ID": os.getenv(
+                "ABDM_CLIENT_ID"
+            ),
+                  "ABDM_CLIENT_SECRET": os.getenv(
+                "ABDM_CLIENT_SECRET"
+            )
+            
+            
+        },
+    ),
 
     # Plug(
     #     name="nhcx",
