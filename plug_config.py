@@ -6,7 +6,7 @@ plugs = [
     Plug(
         name="abdm",
         package_name="git+https://github.com/care-ecosystem/care_abdm.git",
-        version="@develop",
+        version="@main",
         configs={
               "ABDM_GATEWAY_URL": os.getenv(
                 "ABDM_GATEWAY_URL"
