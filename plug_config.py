@@ -52,7 +52,7 @@ plugs = [
     Plug(
         name="care_radiology",
         package_name="git+https://github.com/care-ecosystem/care_radiology.git",
-        version="@main",
+        version="@dev",
         configs={
             "CARE_RADIOLOGY_DCM4CHEE_DICOMWEB_BASEURL": os.getenv(
                 "CARE_RADIOLOGY_DCM4CHEE_DICOMWEB_BASEURL"
@@ -194,7 +194,7 @@ plugs = [
     Plug(
         name="care_dvdms",
         package_name="git+https://github.com/care-ecosystem/care_dvdms.git",
-        version="@main",
+        version="@dev",
         configs={
             "DVDMS_API_ENDPOINT": os.getenv(
                 "DVDMS_API_ENDPOINT"
